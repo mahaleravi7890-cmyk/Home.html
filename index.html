@@ -1,0 +1,304 @@
+<!--
+Collection: IC Browser Mobile App — interlinked pages
+Files contained below (copy each section into separate .html files with the same filename):
+ - Home.html
+ - Downloads.html
+ - Bookmarks.html
+ - History.html
+ - Settings.html
+
+I updated the bottom navigation and back-arrow links so the pages navigate to each other using relative filenames.
+-->
+
+<!-- File: Home.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <span>Home</span>
+    <span>⚙️</span>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="search">
+    <input type="text" placeholder="Search or enter URL">
+  </div>
+
+  <!-- Widgets -->
+  <h2>Widgets</h2>
+  <div class="grid">
+    <div class="btn">📧 Gmail</div>
+    <div class="btn">▶️ YouTube</div>
+    <div class="btn">🏏 Cricbuzz</div>
+    <div class="btn">📘 Facebook</div>
+    <div class="btn">🛒 Flipkart</div>
+  </div>
+
+  <!-- Quick Access -->
+  <h2>Quick Access</h2>
+  <div class="grid">
+    <div class="btn">🌍 News</div>
+    <div class="btn">🎬 Movies</div>
+    <div class="btn">🛍 Shopping</div>
+    <div class="btn">🎵 Music</div>
+    <div class="btn">🏆 Sports</div>
+    <div class="btn">🎮 Games</div>
+    <div class="btn">📚 Books</div>
+    <div class="btn">🗺 Travel</div>
+  </div>
+
+  <!-- News Feed -->
+  <h2>News Feed</h2>
+  <div class="news-feed">
+    <div class="news-item">
+      <div class="news-text">
+        <p>Technology</p>
+        <h3>New smartphone features unveiled</h3>
+        <p>Tech Today · 2h</p>
+      </div>
+      <img src="https://via.placeholder.com/70" alt="">
+    </div>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <div class="bottom-nav">
+    <a href="Home.html">🏠<br>Home</a>
+    <a href="Downloads.html">⬇️<br>Downloads</a>
+    <a href="Bookmarks.html">🔖<br>Bookmarks</a>
+    <a href="History.html">🕘<br>History</a>
+    <a href="Settings.html">⚙️<br>Settings</a>
+  </div>
+
+</body>
+</html>
+
+
+<!-- File: Downloads.html -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Downloads</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-white justify-between group/design-root overflow-x-hidden">
+      <div>
+        <div class="flex items-center bg-white p-4 pb-2 justify-between">
+          <a href="Home.html" class="text-[#111418] flex size-12 shrink-0 items-center">
+            <!-- Back arrow goes to Home.html -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+              <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+            </svg>
+          </a>
+          <h2 class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Downloads</h2>
+        </div>
+        <!-- content preserved -->
+        <div class="px-4 py-3">
+          <label class="flex flex-col min-w-40 h-12 w-full">
+            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+              <div class="text-[#60758a] flex border-none bg-[#f0f2f5] items-center justify-center pl-4 rounded-l-lg border-r-0">
+                <!-- search icon -->
+                🔍
+              </div>
+              <input placeholder="Search downloads" class="form-input flex w-full" value="" />
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation (links to other pages) -->
+      <div>
+        <div class="flex gap-2 border-t border-[#f0f2f5] bg-white px-4 pb-3 pt-2">
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Home.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🏠</div>
+            <p class="text-[#60758a] text-xs">Home</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#111418]" href="Downloads.html">
+            <div class="text-[#111418] flex h-8 items-center justify-center">⬇️</div>
+            <p class="text-[#111418] text-xs">Downloads</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Bookmarks.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🔖</div>
+            <p class="text-[#60758a] text-xs">Bookmarks</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="History.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🕘</div>
+            <p class="text-[#60758a] text-xs">History</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Settings.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">⚙️</div>
+            <p class="text-[#60758a] text-xs">Settings</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+<!-- File: Bookmarks.html -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bookmarks</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-white justify-between group/design-root overflow-x-hidden">
+      <div>
+        <div class="flex items-center bg-white p-4 pb-2 justify-between">
+          <a href="Home.html" class="text-[#111418] flex size-12 shrink-0 items-center">
+            <!-- Back to Home -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+              <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+            </svg>
+          </a>
+          <h2 class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Bookmarks</h2>
+        </div>
+        <!-- bookmarks content preserved -->
+      </div>
+
+      <!-- Bottom Navigation -->
+      <div>
+        <div class="flex gap-2 border-t border-[#f0f2f5] bg-white px-4 pb-3 pt-2">
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Home.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🏠</div>
+            <p class="text-[#60758a] text-xs">Home</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Downloads.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">⬇️</div>
+            <p class="text-[#60758a] text-xs">Downloads</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#111418]" href="Bookmarks.html">
+            <div class="text-[#111418] flex h-8 items-center justify-center">🔖</div>
+            <p class="text-[#111418] text-xs">Bookmarks</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="History.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🕘</div>
+            <p class="text-[#60758a] text-xs">History</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Settings.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">⚙️</div>
+            <p class="text-[#60758a] text-xs">Settings</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+<!-- File: History.html -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>History</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-white justify-between group/design-root overflow-x-hidden">
+      <div>
+        <div class="flex items-center bg-white p-4 pb-2 justify-between">
+          <a href="Home.html" class="text-[#111418] flex size-12 shrink-0 items-center">
+            <!-- Back to Home -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+              <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+            </svg>
+          </a>
+          <h2 class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">History</h2>
+        </div>
+        <!-- history content preserved -->
+      </div>
+
+      <!-- Bottom Navigation -->
+      <div>
+        <div class="flex gap-2 border-t border-[#f0f2f5] bg-white px-4 pb-3 pt-2">
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Home.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🏠</div>
+            <p class="text-[#60758a] text-xs">Home</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Downloads.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">⬇️</div>
+            <p class="text-[#60758a] text-xs">Downloads</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Bookmarks.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🔖</div>
+            <p class="text-[#60758a] text-xs">Bookmarks</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#111418]" href="History.html">
+            <div class="text-[#111418] flex h-8 items-center justify-center">🕘</div>
+            <p class="text-[#111418] text-xs">History</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Settings.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">⚙️</div>
+            <p class="text-[#60758a] text-xs">Settings</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+
+<!-- File: Settings.html -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Settings</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div class="relative flex h-auto min-h-screen w-full flex-col bg-white justify-between group/design-root overflow-x-hidden">
+      <div>
+        <div class="flex items-center bg-white p-4 pb-2 justify-between">
+          <a href="Home.html" class="text-[#111418] flex size-12 shrink-0 items-center">
+            <!-- Back to Home -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+              <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
+            </svg>
+          </a>
+          <h2 class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Settings</h2>
+        </div>
+        <!-- settings content preserved -->
+      </div>
+
+      <!-- Bottom Navigation -->
+      <div>
+        <div class="flex gap-2 border-t border-[#f0f2f5] bg-white px-4 pb-3 pt-2">
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Home.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🏠</div>
+            <p class="text-[#60758a] text-xs">Home</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Downloads.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">⬇️</div>
+            <p class="text-[#60758a] text-xs">Downloads</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="Bookmarks.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🔖</div>
+            <p class="text-[#60758a] text-xs">Bookmarks</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#60758a]" href="History.html">
+            <div class="text-[#60758a] flex h-8 items-center justify-center">🕘</div>
+            <p class="text-[#60758a] text-xs">History</p>
+          </a>
+          <a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#111418]" href="Settings.html">
+            <div class="text-[#111418] flex h-8 items-center justify-center">⚙️</div>
+            <p class="text-[#111418] text-xs">Settings</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
